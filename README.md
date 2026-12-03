@@ -4,10 +4,18 @@ A native Flutter Jellyfin client for Samsung Tizen 6.0+ TVs (normally 2021 and
 newer). Free to download; bring your own Jellyfin server. No server address,
 account or media library is bundled.
 
-[Download the 1.5 TPK](https://github.com/Zoraz01/zorofin-tizen-releases/releases/download/tizen-v1.5.0/zorofin-tizen-1.5.0.tpk) ·
+[Download the 1.5.1 TPK](https://github.com/Zoraz01/zorofin-tizen-releases/releases/download/tizen-v1.5.1/zorofin-tizen-1.5.1.tpk) ·
 [Install guide](https://zorofin.app/samsung-tv) ·
-[Release notes](https://github.com/Zoraz01/zorofin-tizen-releases/releases/tag/tizen-v1.5.0) ·
+[Release notes](https://github.com/Zoraz01/zorofin-tizen-releases/releases/tag/tizen-v1.5.1) ·
 [Support](https://zorofin.app/support) · [Privacy](https://zorofin.app/privacy)
+
+## Release 1.5.1
+
+Release `tizen-v1.5.1` contains app version **1.5.1** (build 171). It is 1.5.0
+plus one fix: pressing Back on Home now asks before leaving the app instead of
+exiting straight away. Build 171 has not yet been run on a Samsung TV; a
+tester is checking it. Package identity, version, privileges, signatures and
+the absence of signing keys, PDBs and private workstation paths were checked.
 
 ## Release 1.5.0
 
@@ -38,13 +46,13 @@ Samsung sign-in/certificate setup where required.
 
 ## Verify the download
 
-The immutable 1.5 TPK is attached to the versioned GitHub release. The website
-may still offer an earlier version; use the release link above for 1.5.0.
+The immutable 1.5.1 TPK is attached to the versioned GitHub release. The website
+may still offer an earlier version; use the release link above for 1.5.1.
 Earlier releases remain available for rollback. Compare the SHA-256 with
 `SHA256SUMS` in the release:
 
 ```sh
-shasum -a 256 zorofin-tizen-1.5.0.tpk
+shasum -a 256 zorofin-tizen-1.5.1.tpk
 ```
 
 ## Distribution and credits

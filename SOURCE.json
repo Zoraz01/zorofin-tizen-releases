@@ -1,8 +1,10 @@
 {
-  "version": "1.5.0",
-  "source_commit": "8ac3b6dbb1407a83224c7e21f2c42c4c2badec25",
-  "build_number": "170",
-  "built": "2026-11-24",
+  "version": "1.5.1",
+  "source_commit": "7fa8475eac45b1fb36f3d6df6bde303ab1ade05d",
+  "source_branch": "fix/samsung-back-exit",
+  "build_number": "171",
+  "built": "2026-12-03",
+  "change_from_1.5.0": "Back on Home asks before exiting the app",
   "package": {
     "api_version": "6.0",
     "profile": "tv-samsung",
@@ -10,9 +12,8 @@
     "signatures": ["author", "distributor"]
   },
   "device_testing": {
-    "samsung_q80b": "An earlier 1.5.0 test build (Nov 24 2026); not build 170",
-    "build_170_on_samsung_tv_or_emulator": false,
-    "shared_flutter_code": "Passed on Fire TV and the Android phone emulator"
+    "build_171_on_samsung_tv_or_emulator": false,
+    "earlier_1_5_0_build": "Samsung Q80B"
   },
   "note": "Source remains private; this repository publishes binaries and release information only."
 }

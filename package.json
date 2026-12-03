@@ -1,12 +1,12 @@
 {
-  "file": "zorofin-tizen-1.5.0.tpk",
-  "bytes": 13090463,
-  "sha256": "47da0405762ac7bb163b27bc5ae30c1e7fb89d4a5f910ba4adfdea7d0c71e544",
+  "file": "zorofin-tizen-1.5.1.tpk",
+  "bytes": 13087148,
+  "sha256": "68e712a683b3989169e8a45d2e7d3f8859ed6455a4a1a22e0bdedc13a8603611",
   "package_id": "org.zorofin.tv",
-  "version": "1.5.0",
-  "build_number": "170",
+  "version": "1.5.1",
+  "build_number": "171",
   "minimum_tizen": "6.0",
   "status": "release",
-  "device_testing": "An earlier 1.5.0 test build ran on a Samsung Q80B; build 170 itself has not run on a Samsung TV or emulator",
+  "device_testing": "Build 171 not yet run on a Samsung TV; an earlier 1.5.0 build ran on a Samsung Q80B",
   "signing": "Re-sign with Samsung certificates covering the target TV DUID before installation"
 }
